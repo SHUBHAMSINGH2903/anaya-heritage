@@ -1,0 +1,10 @@
+{
+  "name": "Anaya Heritage",
+  "short_name": "Anaya",
+  "description": "Luxury handmade rugs and handcrafted home décor from India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f0",
+  "theme_color": "#c9a04a",
+  "icons": []
+}
